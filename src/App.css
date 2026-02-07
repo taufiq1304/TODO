@@ -1,0 +1,44 @@
+.app-container{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	gap: 1rem;
+	padding: 1rem;
+	box-sizing: border-box;
+	text-align: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 2rem auto;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.06); 
+}
+
+input[type="text"]{
+	padding: 0.5rem;
+	width: 260px;
+	border-radius: 4px;
+	border: 1px solid #ccc;
+}
+
+button{
+	padding: 0.5rem 1rem;
+	border-radius: 4px;
+	border: none;
+	background: #007bff;
+	color: white;
+	cursor: pointer;
+}
+
+.child{
+	width: 100%;
+	max-width: 640px;
+	background: #f8f9fa; 
+	padding: 0.5rem 0.5rem;
+	border-radius: 6px;
+}
+.parent{
+    display: flex;
+    gap: 10px;
+}
