@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input id="name" type="text" placeholder="enter your name">
+    <input id="age" type="text" placeholder="enter your email">
+    <input id="course" type="text" placeholder="enter your course">
+
+   <button onclick="add()"> ADD</button>
+
+
+    <script>
+
+ function add() {
+            var name = document.getElementById("name").value;
+            var age = document.getElementById("age").value;
+            var course = document.getElementById("course").value;
+            console.log(name, age, course)
+            var obj={
+                objName:name,
+                objAge:age,
+                objCourse:course
+            }
+            console.log(obj)
+        }
+    </script>
+    
+</body>
+</html>
